@@ -2,7 +2,7 @@
 
 ## System
 
-![System context diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)
+<object type="image/svg+xml" data="../generated/system.svg"></object>
 
 ### Registration
 
