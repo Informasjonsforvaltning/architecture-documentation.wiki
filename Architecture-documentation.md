@@ -24,7 +24,7 @@ The resulting data catalogs are treated like any other external catalog and are 
 
 ## 🔄 Harvesting
 
-**Harvesting** is a system for ingesting metadata from data catalogs. These catalogs can either be external, from organizations that maintain their own catalogs, or internal, from catalogs created using the **Registration** system.
+**Harvesting** is a system for ingesting from data catalogs. These catalogs can either be external, from organizations that maintain their own catalogs, or internal, from catalogs created using the **Registration** system.
 
 **Harvesting** supports various resource types, including datasets, data services, general services, events, concepts, and information models. It consumes metadata in RDF format, enriches the content, and transforms it into formats that are better suited for frontend applications and search indexing.
 
@@ -33,6 +33,7 @@ The resulting data catalogs are treated like any other external catalog and are 
 ## 🌐 Portal
 
 **Portal** is a system for searching and browsing metadata related to datasets, data services, general services, events, concepts, and information models. It consumes metadata from **Harvesting** and builds various indexes and databases to support:
+
 * Full-text search
 * Semantic search (e.g., using RAG)
 * SPARQL queries
