@@ -12,6 +12,13 @@ The architecture consists of the following subsystems:
 
 [![System context diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)
 
+And supports the following standards:
+
+* Dataset and Data Service 
+* Service
+* Concept
+* Information model
+
 > 💡 **Tip:** Click on the images to get a full view of the diagrams. In the full view, every container (deployable unit) is also clickable and will redirect you to the actual repository on GitHub.
 
 ## 📝 Registration
