@@ -2,7 +2,7 @@
 
 This wiki provides a structured overview of the system architecture behind **data.norge.no** — a national data catalog designed to support the sharing and discovery of public sector data in Norway — as well as adjacent or supporting systems.
 
-The architecture consists of:
+The architecture consists of the following subsystems:
 
 * 📝 Registration – For registering and maintaining metadata.
 * 🌐 Portal – For searching and browsing metadata.
