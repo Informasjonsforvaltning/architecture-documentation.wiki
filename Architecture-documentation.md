@@ -16,7 +16,9 @@ The architecture consists of the following subsystems:
 
 ## 📝 Registration
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+**Registration** is a system for registering and maintaining metadata, intended for organizations that do not have their own systems or data catalog. Employees within these organizations use **Registration** to create and manage metadata for datasets, data services, general services, and concepts.
+
+The resulting data catalogs are treated like any other external catalog and are harvested through the same harvesting process.
 
 [![Registration container diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/registration.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/registration.svg)
 
