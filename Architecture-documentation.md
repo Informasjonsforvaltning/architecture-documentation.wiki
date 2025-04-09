@@ -11,7 +11,7 @@ The architecture of data.norge.no is divided into several subsystems, each servi
 
 [![System context diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)
 
-> 💡 **Tip:** Click on the images to get a full view of the diagrams. In the full view (except for System), every container (deployable unit) is also clickable and will redirect you to the actual repository on GitHub.
+> 💡 **Tip:** Click on the images to get a full view of the diagrams. In the full view, every container (deployable unit) is also clickable and will redirect you to the actual repository on GitHub.
 
 ## Registration
 
