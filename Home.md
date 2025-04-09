@@ -2,7 +2,7 @@
 
 ## System
 
-<object type="image/svg+xml" data="../generated/system.svg"></object>
+<object type="image/svg+xml" data="https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg"></object>
 
 ### Registration
 
