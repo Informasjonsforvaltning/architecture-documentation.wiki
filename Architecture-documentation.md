@@ -16,7 +16,7 @@ The architecture consists of the following subsystems:
 
 ## 📝 Registration
 
-**Registration** is a system for registering and maintaining metadata, intended for organizations that do not have their own systems or data catalog. Employees within these organizations use **Registration** to create and manage metadata for datasets, data services, general services, and concepts.
+**Registration** is a system for registering and maintaining metadata, intended for organizations that do not have their own systems or data catalog. Employees within these organizations use **Registration** to create and manage metadata for datasets, data services, services, and concepts.
 
 The resulting data catalogs are treated like any other external catalog and are harvested through the same harvesting process.
 
@@ -26,13 +26,13 @@ The resulting data catalogs are treated like any other external catalog and are 
 
 **Harvesting** is a system for ingesting from data catalogs. These catalogs can either be external, from organizations that maintain their own catalogs, or internal, from catalogs created using the **Registration** system.
 
-**Harvesting** supports various resource types, including datasets, data services, general services, events, concepts, and information models. It consumes metadata in RDF format, enriches the content, and transforms it into formats that are better suited for frontend applications and search indexing.
+**Harvesting** supports various resource types, including datasets, data services, services, events, concepts, and information models. It consumes metadata in RDF format, enriches the content, and transforms it into formats that are better suited for frontend applications and search indexing.
 
 [![Harvesting container diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/harvesting.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/harvesting.svg)
 
 ## 🌐 Portal
 
-**Portal** is a system for searching and browsing metadata related to datasets, data services, general services, events, concepts, and information models. It consumes metadata from **Harvesting** and builds various indexes and databases to support:
+**Portal** is a system for searching and browsing metadata related to datasets, data services, services, events, concepts, and information models. It consumes metadata from **Harvesting** and builds various indexes and databases to support:
 
 * Full-text search
 * Semantic search (e.g., using RAG)
