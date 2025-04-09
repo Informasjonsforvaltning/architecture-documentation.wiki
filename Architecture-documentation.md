@@ -6,7 +6,7 @@ The architecture consists of the following subsystems:
 
 * 📝 Registration – For registering and maintaining metadata.
 * 🌐 Portal – For searching and browsing metadata.
-* 🔄 Harvesting – For ingesting metadata from external sources.
+* 🔄 Harvesting – For ingesting metadata from data catalogs.
 * 📏 Metadata Quality – For validating and enriching metadata.
 * 🧑‍💼 IAM (Identity & Access Management) – For authentication and authorization.
 
