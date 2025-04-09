@@ -7,7 +7,7 @@ The architecture consists of the following subsystems:
 * 📝 Registration – For registering and maintaining metadata.
 * 🌐 Portal – For searching and browsing metadata.
 * 🔄 Harvesting – For ingesting metadata from data catalogs.
-* 📏 Metadata Quality – For validating and enriching metadata.
+* 📏 Metadata Quality – For validating and enriching metadata about datasets.
 * 🧑‍💼 IAM (Identity & Access Management) – For authentication and authorization.
 
 [![System context diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)
