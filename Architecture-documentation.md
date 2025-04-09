@@ -12,12 +12,14 @@ The architecture consists of the following subsystems:
 
 [![System context diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)
 
-And supports the following standards:
+And supports the following resource types and standards:
 
-* Dataset and Data Service 
-* Service
-* Concept
-* Information model
+* [Dataset and Data Service](https://data.norge.no/specification/dcat-ap-no) 
+* [Service](https://data.norge.no/specification/cpsv-ap-no)
+* [Concept](https://data.norge.no/specification/skos-ap-no-begrep)
+* [Information model](https://data.norge.no/specification/modelldcat-ap-no)
+
+and a standard for [Dataset Quality](https://data.norge.no/specification/dqv-ap-no)
 
 > 💡 **Tip:** Click on the images to get a full view of the diagrams. In the full view, every container (deployable unit) is also clickable and will redirect you to the actual repository on GitHub.
 
