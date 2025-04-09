@@ -40,7 +40,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor i
 
 **Metadata Quality** is a system for computing quality scores on metadata about datasets. It consumes harvested datasets and evaluates them based on predefined criteria to produce a quality score.
 
-This score is then used by the Portal to present an indication of metadata quality to end users.
+This score is then used by the **Portal** to present an indication of metadata quality to end users.
 
 [![Metadata Quality container diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/quality.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/quality.svg)
 
