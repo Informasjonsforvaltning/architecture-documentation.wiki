@@ -44,7 +44,7 @@ The resulting data catalogs are treated like any other external catalog and are 
 
 ## 📏 Metadata Quality
 
-**Metadata Quality** is a system for computing quality scores on metadata about datasets. It consumes harvested datasets and evaluates them based on predefined criteria to produce a quality score.
+**Metadata Quality** is a system for computing quality scores on metadata about datasets. It consumes metadata on datasets from **Harvesting** and evaluates them based on predefined criteria to produce a quality score.
 
 This score is then used by the **Portal** to present an indication of metadata quality to end users.
 
