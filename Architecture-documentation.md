@@ -12,7 +12,7 @@ The architecture consists of the following subsystems:
 
 [![System context diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)
 
-And supports the following resource types and standards:
+and supports the following resource types (standards):
 
 * [Dataset and Data Service](https://data.norge.no/specification/dcat-ap-no) 
 * [Service](https://data.norge.no/specification/cpsv-ap-no)
