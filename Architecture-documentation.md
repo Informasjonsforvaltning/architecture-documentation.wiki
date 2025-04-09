@@ -5,8 +5,8 @@ This wiki provides a structured overview of the system architecture behind **dat
 The architecture consists of the following subsystems:
 
 * 📝 Registration – For registering and maintaining metadata.
+* 🔄 Harvesting – For ingesting and enriching metadata from data catalogs
 * 🌐 Portal – For searching and browsing metadata.
-* 🔄 Harvesting – For ingesting and enriching metadata from data catalogs.
 * 📏 Metadata Quality – For computing scores on metadata about datasets.
 * 🧑‍💼 IAM (Identity & Access Management) – For authentication and authorization.
 
