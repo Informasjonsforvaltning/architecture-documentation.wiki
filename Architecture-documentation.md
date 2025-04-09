@@ -8,7 +8,7 @@ The architecture consists of the following subsystems:
 * 🔄 Harvesting – For ingesting and enriching metadata.
 * 🌐 Portal – For searching and browsing metadata.
 * 📏 Metadata Quality – For computing scores on metadata about datasets.
-* 🧑‍💼 IAM (Identity & Access Management) – For authentication and authorization.
+* 🧑‍💼 Identity & Access Management (IAM) – For authentication and authorization.
 
 [![System context diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)
 
