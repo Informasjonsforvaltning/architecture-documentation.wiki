@@ -25,15 +25,15 @@ and a standard for [Dataset Quality](https://data.norge.no/specification/dqv-ap-
 
 ## Registration
 
-**Registration** is a system for registering and maintaining metadata, intended for organizations that do not have their own systems or data catalog. Employees within these organizations use **Registration** to create and manage metadata for datasets, data services, services, and concepts.
+**Registration** is a system for registering and maintaining metadata, intended for organizations that do not have their own data catalog. Employees within these organizations use **Registration** to create and manage metadata for datasets, data services, services, and concepts.
 
-The resulting data catalogs are treated like any other external catalog and are harvested through the same harvesting process.
+The resulting data catalogs are treated like any other external data catalog and are harvested through the same harvesting process.
 
 [![Registration container diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/registration.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/registration.svg)
 
 ## Harvesting
 
-**Harvesting** is a system for ingesting from data catalogs. These catalogs can either be external, from organizations that maintain their own catalogs, or internal, from catalogs created using the **Registration** system.
+**Harvesting** is a system for ingesting metadata from data catalogs. These catalogs can either be external, from organizations that maintain their own catalogs, or internal, from catalogs created using the **Registration** system.
 
 **Harvesting** supports various resource types, including datasets, data services, services, events, concepts, and information models. It consumes metadata in RDF format, enriches the content, and transforms it into formats that are better suited for frontend applications and search indexing.
 
