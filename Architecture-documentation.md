@@ -60,7 +60,7 @@ This score is then used by the **Portal** to present an indication of metadata q
 
 [![Metadata Quality container diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/quality.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/quality.svg)
 
-## 🧑‍💼 Identity & Access Management (IAM)
+## Identity & Access Management (IAM)
 
 **IAM** is a system for handling authentication and authorization across the platform. It integrates with multiple identity providers and supports the OpenID Connect protocol to enable secure and flexible user access.
 
