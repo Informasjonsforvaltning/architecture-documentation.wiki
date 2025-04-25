@@ -4,11 +4,11 @@ This wiki provides a structured overview of the system architecture behind [**da
 
 The architecture consists of the following subsystems:
 
-* 📝 Registration – For registering and maintaining metadata.
-* 🔄 Harvesting – For ingesting and enriching metadata.
-* 🌐 Portal – For searching and browsing metadata.
-* 📏 Metadata Quality – For computing scores on metadata about datasets.
-* 🧑‍💼 Identity & Access Management (IAM) – For authentication and authorization.
+* Registration – For registering and maintaining metadata.
+* Harvesting – For ingesting and enriching metadata.
+* Portal – For searching and browsing metadata.
+* Metadata Quality – For computing scores on metadata about datasets.
+* Identity & Access Management (IAM) – For authentication and authorization.
 
 [![System context diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/system.svg)
 
@@ -23,7 +23,7 @@ and a standard for [Dataset Quality](https://data.norge.no/specification/dqv-ap-
 
 > 💡 **Tip:** Click on the images to get a full view of the diagrams. In the full view, every container (deployable unit) is also clickable and will redirect you to the actual repository on GitHub.
 
-## 📝 Registration
+## Registration
 
 **Registration** is a system for registering and maintaining metadata, intended for organizations that do not have their own systems or data catalog. Employees within these organizations use **Registration** to create and manage metadata for datasets, data services, services, and concepts.
 
@@ -31,7 +31,7 @@ The resulting data catalogs are treated like any other external catalog and are 
 
 [![Registration container diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/registration.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/registration.svg)
 
-## 🔄 Harvesting
+## Harvesting
 
 **Harvesting** is a system for ingesting from data catalogs. These catalogs can either be external, from organizations that maintain their own catalogs, or internal, from catalogs created using the **Registration** system.
 
@@ -39,7 +39,7 @@ The resulting data catalogs are treated like any other external catalog and are 
 
 [![Harvesting container diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/harvesting.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/harvesting.svg)
 
-## 🌐 Portal
+## Portal
 
 **Portal** is a system for searching and browsing metadata related to datasets, data services, services, events, concepts, and information models. It consumes metadata from **Harvesting** and builds various indexes and databases to support:
 
@@ -52,7 +52,7 @@ The resulting data catalogs are treated like any other external catalog and are 
 
 [![Portal container diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/portal.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/portal.svg)
 
-## 📏 Metadata Quality
+## Metadata Quality
 
 **Metadata Quality** is a system for computing quality scores on metadata about datasets. It consumes metadata on datasets from **Harvesting** and evaluates them based on predefined criteria to produce a quality score.
 
