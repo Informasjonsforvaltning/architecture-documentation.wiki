@@ -1,6 +1,6 @@
 # Introduction
 
-This wiki provides a structured overview of the system architecture behind [**data.norge.no**](https://data.norge.no/en) — a national data catalog designed to support the sharing and discovery of public sector data in Norway — as well as adjacent or supporting systems. 
+This wiki provides a structured overview of the system architecture behind [**data.norge.no**](https://data.norge.no/en) — a national data catalog designed to support the sharing and discovery of public sector data in Norway — as well as supporting systems. 
 
 The architecture consists of the following subsystems:
 
@@ -17,7 +17,7 @@ and supports the following resource types (standards):
 * [Dataset and Data Service](https://data.norge.no/specification/dcat-ap-no) 
 * [Service](https://data.norge.no/specification/cpsv-ap-no)
 * [Concept](https://data.norge.no/specification/skos-ap-no-begrep)
-* [Information model](https://data.norge.no/specification/modelldcat-ap-no)
+* [Information Model](https://data.norge.no/specification/modelldcat-ap-no)
 
 and a standard for [Dataset Quality](https://data.norge.no/specification/dqv-ap-no)
 
@@ -25,7 +25,12 @@ and a standard for [Dataset Quality](https://data.norge.no/specification/dqv-ap-
 
 ## Registration
 
-**Registration** is a system for registering and maintaining metadata, intended for organizations that do not have their own data catalog. Employees within these organizations use **Registration** to create and manage metadata for datasets, data services, services, and concepts.
+**Registration** is a system for registering and maintaining metadata, intended for organizations that do not have their own data catalog. Employees within these organizations use **Registration** to create and manage metadata for:
+
+* Dataset
+* Data Service
+* Service
+* Concept
 
 The resulting data catalogs are treated like any other external data catalog and are harvested through the same harvesting process.
 
@@ -35,13 +40,31 @@ The resulting data catalogs are treated like any other external data catalog and
 
 **Harvesting** is a system for ingesting metadata from data catalogs. These catalogs can either be external, from organizations that maintain their own catalogs, or internal, from catalogs created using the **Registration** system.
 
-**Harvesting** supports various resource types, including datasets, data services, services, events, concepts, and information models. It consumes metadata in RDF format, enriches the content, and transforms it into formats that are better suited for frontend applications and search indexing.
+**Harvesting** ingests: 
+
+* Dataset
+* Data Service
+* Service
+* Concept
+* Event 
+* Information Model
+
+**Harvesting** consumes metadata in RDF format, enriches the content, and transforms it into formats that are better suited for frontend applications and search indexing.
 
 [![Harvesting container diagram](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/harvesting.svg)](https://raw.githubusercontent.com/Informasjonsforvaltning/architecture-documentation/refs/heads/main/generated/harvesting.svg)
 
 ## Portal
 
-**Portal** is a system for searching and browsing metadata related to datasets, data services, services, events, concepts, and information models. It consumes metadata from **Harvesting** and builds various indexes and databases to support:
+**Portal** is a system for searching and browsing metadata related to:
+
+* Dataset
+* Data Service
+* Service
+* Concept
+* Event 
+* Information Model
+
+**Portal** consumes metadata from **Harvesting** and builds various indexes and databases to support:
 
 * Full-text search
 * Semantic search (e.g., using RAG)
