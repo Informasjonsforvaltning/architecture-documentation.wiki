@@ -15,7 +15,7 @@ The architecture consists of the following subsystems:
 and supports the following resource types (standards):
 
 * [Dataset and Data Service](https://data.norge.no/specification/dcat-ap-no) 
-* [Service](https://data.norge.no/specification/cpsv-ap-no)
+* [Service and Event](https://data.norge.no/specification/cpsv-ap-no)
 * [Concept](https://data.norge.no/specification/skos-ap-no-begrep)
 * [Information Model](https://data.norge.no/specification/modelldcat-ap-no)
 
@@ -45,8 +45,8 @@ The resulting data catalogs are treated like any other external data catalog and
 * Dataset
 * Data Service
 * Service
-* Concept
 * Event 
+* Concept
 * Information Model
 
 **Harvesting** consumes metadata in RDF format, enriches the content, and transforms it into formats that are better suited for frontend applications and search indexing.
