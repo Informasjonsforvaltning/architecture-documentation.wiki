@@ -182,6 +182,9 @@ The current system architecture includes several components that rely on proprie
 - Better ACID compliance
 - Reduced licensing concerns
 
+#### Implementation
+[See this page for more information about the implementation of the migration.](https://github.com/Informasjonsforvaltning/architecture-documentation/wiki/MongoDB-migration-strategy) 
+
 ## Identity and Access Management
 
 ### Current IAM Integration
