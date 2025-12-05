@@ -183,7 +183,7 @@ The current system architecture includes several components that rely on proprie
 - Reduced licensing concerns
 
 #### Implementation
-[See this page for more information about the implementation of the migration.](https://github.com/Informasjonsforvaltning/architecture-documentation/wiki/MongoDB-migration-strategy) 
+[See this page for more information about how to implement the migration.](https://github.com/Informasjonsforvaltning/architecture-documentation/wiki/MongoDB-migration-strategy) 
 
 ## Identity and Access Management
 
