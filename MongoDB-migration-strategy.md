@@ -1,34 +1,3 @@
-# Applications planned for PostgreSQL migration
-
-## Completed Migrations
-
-### November 2025
-- **fdk-resource-service**
-
-## Planned Migrations
-
-### December 2025
-- **service-catalog**
-
-### 2026
-- **catalog-admin-service**
-- **catalog-comments-service**
-- **catalog-history-service**
-- **catalog-view-api**
-- **concept-catalog**
-- **data-service-catalog**
-- **dataset-catalog**
-- **fdk-concept-harvester**
-- **fdk-dataservice-harvester**
-- **fdk-dataset-harvester**
-- **fdk-event-harvester**
-- **fdk-harvest-admin**
-- **fdk-informationmodel-harvester**
-- **fdk-public-service-harvester**
-- **organization-catalog**
-- **reference-data**
-- **terms-and-conditions**
-
 # Spring Boot Database Migration from MongoDB to PostgreSQL
 
 All the applications mentioned above is either a Spring Boot application or will be refactored as a Spring Boot application before migrating to PostgreSQL, following is a description of migrating a generic application from a MongoDB to PostgreSQL.
