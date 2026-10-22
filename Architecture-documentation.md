@@ -152,38 +152,7 @@ The current system architecture includes several components that rely on proprie
 
 ## Data Storage and Persistence
 
-### MongoDB Replacement
-
-**Current Dependency:**
-- MongoDB (SSPL License)
-
-**Open-Source Alternative:**
-- **PostgreSQL**
-  - **License:** PostgreSQL License (OSI approved)
-  - **Features:** JSON/JSONB support, full-text search, ACID compliance
-  - **Migration Complexity:** Low to Moderate
-
-**Migration Strategy:**
-
-#### Metadata Collections (Low Complexity)
-1. **Dependency Update:** Replace `spring-boot-starter-data-mongodb` with `spring-boot-starter-data-jpa`
-2. **Driver Addition:** Add PostgreSQL driver dependency
-3. **Annotation Conversion:** Convert MongoDB annotations to JPA annotations
-4. **Configuration Update:** Update `application.yml` with PostgreSQL connection properties
-
-#### RDF Storage Collections (Low Complexity)
-1. **Custom Logic Refactoring:** Minor updates to RDF storage logic
-2. **JSON/JSONB Integration:** Leverage PostgreSQL's JSON capabilities for enhanced indexing
-3. **Repository Abstraction:** Maintain Spring Data repository pattern
-
-**Benefits:**
-- Dual storage strategy remains identical
-- Enhanced indexing capabilities with JSONB
-- Better ACID compliance
-- Reduced licensing concerns
-
-#### Implementation
-[See this page for more information about how to implement the migration.](https://github.com/Informasjonsforvaltning/architecture-documentation/wiki/MongoDB-migration-strategy) 
+[The project has fully migrated from MongoDB to PostgreSQL, see this page for a more detailed overview of the migration strategy used.](https://github.com/Informasjonsforvaltning/architecture-documentation/wiki/MongoDB-migration-strategy) 
 
 ## Identity and Access Management
 
